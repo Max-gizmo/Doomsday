@@ -1,0 +1,8 @@
+name = "doomsday-api"
+main = "src/worker.js"
+compatibility_date = "2026-07-01"
+
+# KV namespace for votes — id filled in after `wrangler kv namespace create VOTES`
+[[kv_namespaces]]
+binding = "VOTES"
+id = "a79f8f9789b5429a9ab8b5f533f9b024"

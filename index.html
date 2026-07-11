@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Таймер судного дня — 13.11.2026</title>
+  <meta name="description" content="Обратный отсчёт до «судного дня» Хайнца фон Фёрстера — пятница, 13 ноября 2026. Технологическая сингулярность в контексте Большой истории. Голосуй за свой сценарий." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+  </div>
+
+  <header class="hero">
+    <div class="badge">☀️ жизнерадостный конец света</div>
+    <h1>Таймер судного дня</h1>
+    <p class="subtitle">
+      Пятница, <strong>13 ноября 2026</strong>, 13:10 UTC — точка технологической
+      сингулярности по уравнению <a href="#science">Хайнца фон Фёрстера</a>.
+    </p>
+  </header>
+
+  <main>
+    <!-- COUNTDOWN -->
+    <section class="countdown-wrap" aria-label="Обратный отсчёт">
+      <div class="countdown" id="countdown">
+        <div class="unit" style="--c:var(--coral)"><span class="num" id="days">—</span><span class="lbl">дней</span></div>
+        <div class="unit" style="--c:var(--turq)"><span class="num" id="hours">—</span><span class="lbl">часов</span></div>
+        <div class="unit" style="--c:var(--blue)"><span class="num" id="mins">—</span><span class="lbl">минут</span></div>
+        <div class="unit" style="--c:var(--purple)"><span class="num" id="secs">—</span><span class="lbl">секунд</span></div>
+      </div>
+      <p class="tick-note" id="tickNote">до предполагаемого «часа X»</p>
+    </section>
+
+    <!-- SCIENCE -->
+    <section id="science" class="science">
+      <h2>Три независимых расчёта сходятся в одну точку</h2>
+      <p class="lead">
+        Разные учёные, разные данные, разные десятилетия — а математика указывает
+        на одну и ту же эпоху. Совпадение? 🤔
+      </p>
+      <div class="conv-grid">
+        <article class="conv" style="--c:var(--coral)">
+          <div class="year">2026</div>
+          <h3>Фон Фёрстер</h3>
+          <p>Гиперболический рост населения уходит в бесконечность. Дата: <b>пт, 13.11.2026</b>.</p>
+          <code>N ∼ 1 / (t* − t)</code>
+        </article>
+        <article class="conv" style="--c:var(--turq)">
+          <div class="year">2027</div>
+          <h3>Панов</h3>
+          <p>Автомодельный ряд революций биосферы и цивилизации сжимается к пределу.</p>
+          <code>y = 1.886 / (2027 − t)</code>
+        </article>
+        <article class="conv" style="--c:var(--blue)">
+          <div class="year">2029</div>
+          <h3>Коротаев / Модис / Курцвейл</h3>
+          <p>«Канонические вехи» Большой истории по данным Модиса — та же гипербола.</p>
+          <code>y = 2.054 / (2029 − t)</code>
+        </article>
+      </div>
+      <p class="foot-note">
+        Сам фон Фёрстер считал это скорее провокацией: людям не размножиться по гиперболе.
+        Но закон роста <em>сложности</em> продолжают компьютеры и ИИ, которых в 1960-м не было —
+        и гипербола, похоже, ещё жива. Что будет в точке t*? Реши сам ⬇️
+      </p>
+    </section>
+
+    <!-- VOTING -->
+    <section id="vote" class="vote">
+      <h2>Что произойдёт в час X?</h2>
+      <p class="lead">Выбери свой сценарий. Один голос на человека — результаты обновляются вживую.</p>
+      <div class="total-bar"><span id="totalVotes">…</span> голосов уже отдано</div>
+      <div class="cards" id="cards"><!-- cards injected by app.js --></div>
+      <p class="revote-hint" id="revoteHint" hidden>Ты уже голосовал — но можно передумать: жми на другой вариант.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Источники:</strong>
+      von Foerster, Mora &amp; Amiot, «Doomsday: Friday, 13 November, A.D. 2026», <i>Science</i> (1960);
+      А. Д. Панов, «Кризис планетарного цикла Универсальной истории»;
+      A. Korotayev, «The 21st Century Singularity: A Re-analysis», <i>Journal of Big History</i>;
+      R. Kurzweil, «The Singularity Is Nearer» (2024).
+    </p>
+    <p class="disclaimer">Сайт создан в развлекательно-просветительских целях. Не является научным прогнозом или инвестиционной рекомендацией. Живите долго и счастливо 🎉</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
